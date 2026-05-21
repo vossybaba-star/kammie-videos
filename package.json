@@ -1,0 +1,27 @@
+{
+  "name": "kammie-videos",
+  "version": "1.0.0",
+  "description": "Kammie social media video exports",
+  "scripts": {
+    "dev":    "npx remotion studio",
+    "render": "node render-all.mjs",
+    "render:clip1": "npx remotion render src/index.ts Signup          out/01-signup.mp4          --codec=h264",
+    "render:clip2": "npx remotion render src/index.ts Strategy        out/02-strategy.mp4        --codec=h264",
+    "render:clip3": "npx remotion render src/index.ts Discover        out/03-discover.mp4        --codec=h264",
+    "render:clip4": "npx remotion render src/index.ts Research        out/04-research.mp4        --codec=h264",
+    "render:clip5": "npx remotion render src/index.ts Sequence        out/05-sequence.mp4        --codec=h264",
+    "render:clip6": "npx remotion render src/index.ts Replies         out/06-replies.mp4         --codec=h264"
+  },
+  "dependencies": {
+    "@remotion/cli":          "4.0.460",
+    "@remotion/google-fonts": "4.0.460",
+    "remotion":               "4.0.460",
+    "react":                  "18.3.1",
+    "react-dom":              "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react":     "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "typescript":       "^5.4.5"
+  }
+}
